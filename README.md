@@ -352,6 +352,7 @@ style.css:
     aspect-ratio : 0.93%
     object-fit: cover;
 }
+```
 ## OUTPUT:
 Screenshot 2026-12-09 121552.png
 Screenshot 2026-12-09 121613.png
